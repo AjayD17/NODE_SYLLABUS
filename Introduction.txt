@@ -1,0 +1,60 @@
+Node:
+    Node.js is an open-source, cross-platform runtime environment that lets you run JavaScript code outside of a web browser (for example, on a server).
+
+In simple words:
+    Normally, JavaScript runs only inside the browser.
+    Node.js allows JavaScript to run on your computer/server as a backend language.
+    It is built on Google Chrome’s V8 JavaScript engine, making it very fast.
+
+Definition:
+    Node.js is a JavaScript runtime environment that enables developers to build scalable, high-performance applications (like web servers, APIs, and real-time apps) using JavaScript on the server side.
+
+Example use:
+    Website backend build (like login, data save, etc.)
+    Real-time apps (chat app, games)
+    File handling, automation scripts
+
+Browser inside example:
+    Eg: alert("Hello!");
+
+Browser outside example:
+    Eg: console.log("Hello from Node.js!");
+
+Frontend (inside browser) → The part that the user interacts with — buttons, forms, design, etc.
+Backend (outside browser) → The part that handles data, connects to the database, and processes the logic behind the scenes.
+
+Eg:
+    Frontend = What users see
+    Backend = What happens behind the scenes
+
+Note:
+    Node.js can directly run only .js files.
+    Because Node.js is a JavaScript runtime.
+    it understands only JavaScript code, not HTML or CSS or JSON directly.
+
+Concepts:
+    1. Introduction to Node.js
+    2. Setup_Global & Local.
+    3. Modules & Requires.
+    4. FileSystem.
+    5. Streams & Buffers.
+    6. Client & Server.
+    7. Request & Response.
+    8. HTML Response & Status code.
+    9. NPM & Dependencies.
+    10. Express JS App.
+    11. Middleware in Express JS App.
+    12. Route Params in Express JS App.
+    13. Query Params in Express JS App.
+    14. Post Request in Express JS App.
+    15. Put Request in Express JS App.
+    16. Patch & Delete Request in Express JS App.
+    17. GetbyId (Middleware).
+    18. Validations in Express JS App.
+    19. Routes in Express JS App.
+    20. Cookies in Express JS App.
+    21. Sessions in Express JS App.
+    22. Passport.js Authentication in Express JS App.
+    23. Mongoose ORM in Express JS App.
+    24. Password Encryption in Express JS App.
+ 

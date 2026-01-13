@@ -1,0 +1,51 @@
+Introduction:
+    Express.js → Node.js framework to create web servers easily.
+    Simplifies routing, middleware, request & response handling, and APIs.
+    Use it instead of writing everything manually with the native http module.
+
+
+Installation Express:
+    npm init -y
+    npm install express
+
+
+| Concept        | Express Example                | Notes                              |
+| -------------- | ------------------------------ | ---------------------------------- |
+| Routing        | `app.get('/', ...)`            | Respond to GET requests            |
+| JSON Response  | `res.json({...})`              | Send JSON easily                   |
+| POST Handling  | `app.post('/api', ...)`        | Access `req.body` using middleware |
+| Route Params   | `req.params.id`                | Dynamic URL segments               |
+| Query Params   | `req.query.q`                  | URL query strings                  |
+| Middleware     | `app.use((req,res,next)=>{})`  | Code runs before route handling    |
+| PUT Request    | `app.put('/user/:id', ...)`    | Update resource completely         |
+| PATCH Request  | `app.patch('/user/:id', ...)`  | Update resource partially          |
+| DELETE Request | `app.delete('/user/:id', ...)` | Remove resource completely         |
+
+
+| Topic               | Purpose                     | Notes / Example               |
+| ------------------- | --------------------------- | ----------------------------- |
+| GetById Middleware  | Fetch resource by ID        | `req.user = ...`              |
+| Validations         | Check input                 | `express-validator`           |
+| Routes              | URL + Method mapping        | `Router()` for modular routes |
+| Cookies             | Store small client data     | `cookie-parser`               |
+| Sessions            | Store server-side user data | `express-session`             |
+| Passport.js         | Authentication              | `passport-local`              |
+| Mongoose ORM        | MongoDB interaction         | `Schema + Model`              |
+| Password Encryption | Secure passwords            | `bcrypt.hash()`               |
+
+
+Concepts:
+    1. Middleware in Express JS App.
+    2. Route Params in Express JS App.
+    3. Query Params in Express JS App.
+    4. Post Request in Express JS App.
+    5. Put Request in Express JS App.
+    6. Patch & Delete Request in Express JS App.
+    7. GetbyId (Middleware).
+    8. Validations in Express JS App.
+    9. Routes in Express JS App.
+    10. Cookies in Express JS App.
+    11. Sessions in Express JS App.
+    12. Passport.js Authentication in Express JS App.
+    13. Mongoose ORM in Express JS App.
+    14. Password Encryption in Express JS App.

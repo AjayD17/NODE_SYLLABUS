@@ -1,0 +1,2 @@
+Hello Node.js! This is written using writeFile.
+This line is appended to the file.

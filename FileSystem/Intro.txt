@@ -1,0 +1,17 @@
+1. What is the File System in Node.js?
+    The File System (fs) module allows Node.js to interact with files on your computer.
+    You can read, write, update, delete, and manipulate files using this module.
+    It’s a built-in module, so you don’t need to install anything.
+
+2. How to use the File System module?
+Step 1: Import fs module
+    const fs = require('fs');
+
+3. Basic File Operations
+    A. Reading a File
+    B. Writing to a File
+    C. Appending to a File
+    D. Deleting a File
+    E. Checking if a File Exists
+    F. Reading a Directory
+

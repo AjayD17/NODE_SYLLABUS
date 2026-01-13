@@ -1,0 +1,2 @@
+Hello! This is example file content.
+Second line of text. fffffff
