@@ -1,0 +1,126 @@
+1. Setup Node.js
+🔹 Download & Install
+    (i) Go to the official site 👉 https://nodejs.org
+
+    (ii) You will see two versions:
+        LTS (Long Term Support) (Recommended) → Stable version for most users.
+        Current → Latest features (not always stable).
+        ✅ Choose LTS and download.
+
+    (iii) Install it (just next → next → finish).
+
+    (iv) After install, open Command Prompt (cmd) or PowerShell and check:
+        node -v
+        npm -v
+
+2. First Node.js Program
+    (i) Create a new file → app.js
+    (ii) Write:
+            console.log("Hello, Node.js!");
+    (iii) Run it:
+            node app.js
+
+3. Global Objects in Node.js
+🔹 Examples:
+    (i) __dirname → gives current directory path
+    (ii) __filename → gives current file path
+    (iii) console.log() → prints messages
+    (iv) setTimeout() → runs after a delay
+    (v) setInterval() → runs repeatedly
+    (vi) process → info about current process (Node app)
+
+Example:
+    console.log("File name:", __filename);
+    console.log("Directory name:", __dirname);
+
+    setTimeout(() => {
+    console.log("This runs after 2 seconds");
+    }, 2000);
+
+    let count = 0;
+    let interval = setInterval(() => {
+    count++;
+    console.log("Count:", count);
+    if (count === 3) clearInterval(interval);
+    }, 1000);
+
+Install Express, Why...?
+1️. Problem
+    console.log() → backend console only (terminal / VS Code terminal).
+    Browser/frontend cannot see it because Node.js runs on server, browser runs on client.
+    So to show backend data in website, we need to send data from Node.js to frontend.
+
+Role:
+    Express.js is mainly used in Node.js backend to send (push) data from backend → frontend.
+
+2️. Solution: Use Express.js to send data
+Example:
+    Step 1: Install Express
+    Open terminal:
+        npm init -y      # initialize project (creates package.json)
+        npm install express
+
+    Step 2: Create server.js (backend)
+        import express from 'express';
+        const app = express();
+        const PORT = 3000;
+
+        // Local objects
+        let username = "Ajay";
+        let age = 25;
+        let fruits = ["Apple", "Banana", "Mango"];
+
+        // Route to send data to frontend
+        app.get("/", (req, res) => {
+            res.send(`
+                <h1>Hello, ${username}!</h1>
+                <p>Age: ${age}</p>
+                <p>Fruits: ${fruits.join(", ")}</p>
+            `);
+        });
+
+        app.listen(PORT, () => {
+            console.log(`Server running at http://localhost:${PORT}`);
+        });
+
+    Step 3: Run server
+        node server.js
+        Open browser → go to http://localhost:3000
+
+You will see:
+    Hello, Ajay!
+    Age: 25
+    Fruits: Apple, Banana, Mango
+
+3️. Key Points
+    Concept	Where it works
+    console.log()	Node.js terminal (backend only)
+    res.send() / HTML	Browser (frontend)
+    Node.js global/local objects	Only backend
+
+So rule:
+    Backend → Node.js code → console.log() (for testing)
+    Frontend → send data from backend (using Express / API) → display in HTML
+
+Key Points:
+Node.js alone (just .js file with console.log):
+    Output → only terminal/console
+        ❌ Cannot directly show in browser
+
+Node.js + HTTP module (built-in http):
+    Can create a simple server
+    Can send HTML or text to browser
+    ✅ Works without Express
+    Example: http.createServer(...)
+
+Node.js + Express:
+    Framework on top of Node.js HTTP module
+    Easier to define routes, serve HTML/JSON, handle APIs
+    ✅ Works in browser, more scalable
+    Example: app.get("/", ...)
+
+Rule of Thumb:
+    If you want to show backend data in website, you must use either:
+    http module → basic server
+    Express → easier & flexible
+    You cannot just use console.log() in Node.js to make data appear in browser.
